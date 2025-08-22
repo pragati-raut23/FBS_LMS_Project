@@ -1,0 +1,1 @@
+package com.firstbit.lms.user; public enum Role { ADMIN, TRAINER, STUDENT }
